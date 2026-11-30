@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DriveEasy - Accueil</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <h1>Louez la voiture idéale en quelques clics</h1>
+      <p class="lead">Citadines, berlines et SUV à prix clairs, avec réservation 100% en ligne.</p>
+      <a href="voitures.html" class="btn btn-warning btn-lg m-1">Voir les voitures</a>
+      <a href="reservation.html" class="btn btn-outline-light btn-lg m-1">Réserver</a>
+    </div>
+  </header>
+
+  <main class="container my-5">
+
+    <!-- Présentation -->
+    <section class="mb-5">
+      <h2 class="text-center mb-3">Qui sommes-nous ?</h2>
+      <p class="text-center">
+        DriveEasy est une entreprise de location de véhicules basée à Gafsa. Notre mission :
+        vous offrir une mobilité simple, flexible et sans mauvaise surprise.
+      </p>
+      <div class="row text-center g-3">
+        <div class="col-6 col-md-3"><div class="p-3 bg-white rounded shadow-sm h-100"><div class="fs-1">🚘</div><h6>Large choix</h6><small>Citadines, berlines, SUV</small></div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-white rounded shadow-sm h-100"><div class="fs-1">💻</div><h6>Réservation en ligne</h6><small>24h/24, 7j/7</small></div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-white rounded shadow-sm h-100"><div class="fs-1">🧾</div><h6>Facture transparente</h6><small>Prix + TVA 19%</small></div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-white rounded shadow-sm h-100"><div class="fs-1">🔁</div><h6>Restitution simple</h6><small>Retour en un clic</small></div></div>
+      </div>
+    </section>
+
+    <!-- 3 cartes phares -->
+    <section class="mb-5">
+      <h2 class="text-center mb-4">Nos catégories phares</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/citadine.jpg" class="card-img-top" alt="Citadine">
+            <div class="card-body">
+              <h5 class="card-title">Citadine</h5>
+              <p class="card-text">Économique et pratique pour la ville. À partir de <b>60 DT/jour</b>.</p>
+              <a href="voitures.html?type=Citadine" class="btn btn-warning">Voir les citadines</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/berline.jpg" class="card-img-top" alt="Berline">
+            <div class="card-body">
+              <h5 class="card-title">Berline</h5>
+              <p class="card-text">Confort et élégance pour vos longs trajets. À partir de <b>90 DT/jour</b>.</p>
+              <a href="voitures.html?type=Berline" class="btn btn-warning">Voir les berlines</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/suv.jpg" class="card-img-top" alt="SUV">
+            <div class="card-body">
+              <h5 class="card-title">SUV</h5>
+              <p class="card-text">Espace et robustesse pour toutes les routes. À partir de <b>100 DT/jour</b>.</p>
+              <a href="voitures.html?type=SUV" class="btn btn-warning">Voir les SUV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accès aux fonctionnalités clés -->
+    <section class="mb-5">
+      <h2 class="text-center mb-3">Accès rapide</h2>
+      <div class="list-group">
+        <a href="voitures.html" class="list-group-item list-group-item-action">🔍 Chercher une voiture</a>
+        <a href="reservation.html" class="list-group-item list-group-item-action">📅 Réserver / enregistrer une restitution</a>
+        <a href="login.html" class="list-group-item list-group-item-action">👤 Créer un compte / se connecter</a>
+        <a href="contact.html" class="list-group-item list-group-item-action">✉️ Nous contacter</a>
+      </div>
+    </section>
+
+    <!-- Vidéo -->
+    <section class="mb-5">
+      <h2 class="text-center mb-3">Découvrez DriveEasy en vidéo</h2>
+      <video controls poster="images/hero.jpg">
+        <source src="videos/demo.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la vidéo.
+      </video>
+    </section>
+
+    <!-- Téléchargements -->
+    <section>
+      <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/common.js"></script>
+  <script>renderLayout();</script>
+</body>
+</html>
